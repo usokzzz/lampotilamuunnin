@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Lämpötilamuunnin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Lämpötilamuunnin</h1>
+
+<select id="suunta">
+    <option value="CF">Celsius → Fahrenheit</option>
+    <option value="FC">Fahrenheit → Celsius</option>
+</select>
+
+<p>Syötä lämpötila:</p>
+<input type="text" id="lampotila">
+
+<button onclick="muunna()">Muunna</button>
+
+<br><br>
+
+<label><input type="radio" name="desimaalit" value="1" checked> 1 desimaali</label><br>
+<label><input type="radio" name="desimaalit" value="2"> 2 desimaalia</label><br>
+<label><input type="radio" name="desimaalit" value="3"> 3 desimaalia</label>
+
+<p id="tulos"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
